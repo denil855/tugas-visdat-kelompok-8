@@ -134,7 +134,7 @@ Bertanggung jawab dalam pengumpulan dan pengelolaan dataset, penyusunan sintaks 
 
 ---
 
-**Mata Kuliah:** Visualisasi Data dan Informasi  
-**Topik:** SDGs 6 – Air Bersih dan Sanitasi Layak  
-**Sumber Data:** Badan Pusat Statistik (BPS)  
-**Tahun:** 2025
+Mata Kuliah: Visualisasi Data dan Informasi  
+Topik: SDGs 6 – Air Bersih dan Sanitasi Layak  
+Sumber Data: Badan Pusat Statistik (BPS)  
+Tahun: 2025
